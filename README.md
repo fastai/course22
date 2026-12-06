@@ -1,12 +1,12 @@
 ## course.fast.ai
 
-This is where you'll find the notebooks, slides, and spreadsheets for the 2022 edition of Practical Deep Learning for Coders. See [course.fast.ai](https://course.fast.ai) for the lessons.
+Здесь вы найдёте ноутбуки, слайды и таблицы для издания 2022 года курса «Practical Deep Learning for Coders» (Практическое глубокое обучение для программистов). Уроки доступны на [course.fast.ai](https://course.fast.ai).
 
-## What's here
+## Что здесь есть
 
-- Repo root: notebooks
-- `clean` folder: notebooks without prose or outputs
-- `xl`: Excel spreadsheets
-- `slides`: Jeremy's slide decks
-- `tools`: Ignore (tools for creating this repo)
-- `getting-started-with-codespaces`: A document to help run the notebooks in a GitHub Codespace
+- Корень репозитория: ноутбуки
+- Папка `clean`: ноутбуки без текста и без вывода
+- `xl`: таблицы Excel
+- `slides`: презентации Джереми
+- `tools`: можно игнорировать (инструменты для создания этого репозитория)
+- `getting-started-with-codespaces`: документ, который поможет запустить ноутбуки в GitHub Codespace
