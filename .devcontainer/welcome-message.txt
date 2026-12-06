@@ -1,6 +1,7 @@
-👋 Добро пожаловать на курс «Practical Deep Learning for Coders» в Codespaces!
+👋 Welcome to "Practical Deep Learning for Coders" in Codespaces!
 
-🛠️  Ваше окружение полностью настроено: установлено всё необходимое ПО и библиотеки машинного обучения.
+🛠️  Your environment is fully setup with all the required software and machine learning libraries.
 
-🚀 Чтобы начать, либо откройте файл ноутбука в редакторе VS Code,
-   либо откройте этот Codespace через «Open in Jupyterlab» на https://github.com/codespaces
+🚀 To get started, either open the notebook file in the VS Code editor,
+   or open this Codespace with "Open in Jupyterlab" at https://github.com/codespaces
+
