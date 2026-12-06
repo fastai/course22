@@ -1,4 +1,3 @@
-## Tools
+## Инструменты
 
-You can ignore this folder - it's tools that Jeremy uses to grab notebooks from Kaggle, and create the "clean" folder.
-
+Эту папку можно игнорировать — здесь инструменты, которые Джереми использует, чтобы загружать ноутбуки с Kaggle и создавать папку «clean».
